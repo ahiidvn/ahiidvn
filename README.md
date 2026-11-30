@@ -9,7 +9,6 @@
     <a href="https://github.com/ahiidvn?tab=repositories">Repositories</a> &nbsp;·&nbsp;
     <a href="https://github.com/ahiidvn?tab=overview">GitHub Activity</a>
   </p>
-  <p><sub>06 TECHNOLOGY DOMAINS &nbsp; / &nbsp; 29 SKILLS &amp; PLATFORMS &nbsp; / &nbsp; ALWAYS CURIOUS</sub></p>
 </div>
 
 ---
