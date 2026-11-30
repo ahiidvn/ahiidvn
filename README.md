@@ -12,7 +12,7 @@ Mình viết code, làm ứng dụng và xây dựng những công cụ giúp c�
 
 [aHí đây rồi (ahi.id.vn)](https://ahi.id.vn) là không gian để mình chia sẻ những gì đã học, những thứ tự tay làm ra và những góc nhìn tích lũy trong quá trình làm việc với công nghệ. Với mình, một sản phẩm tốt không nhất thiết phải phức tạp. Nó cần giải quyết đúng vấn đề, dễ sử dụng và đủ tin cậy để tiếp tục phát triển.
 
-> Tôi viết mình vào những điều biết chạy.
+> Chia sẻ điều tôi biết · Xây dựng điều tôi thích.
 
 ## 02 / What I build
 
@@ -136,7 +136,6 @@ Nếu bạn cũng quan tâm đến web development, .NET, tự động hóa, Pow
 
 <div align="center">
   <h3>Viết điều có ích. Làm thứ có giá trị.</h3>
-  <p><em>Chia sẻ điều tôi biết · Xây dựng điều tôi thích.</em></p>
   <p><a href="https://ahi.id.vn"><strong>ahi.id.vn</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ahiidvn">@ahiidvn</a></p>
   <sub>Made with curiosity, care &amp; a little bit of code.</sub>
 </div>
