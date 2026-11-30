@@ -1,8 +1,7 @@
 <!-- aHí / GitHub Profile v2.0 · All artwork is stored in this repository. -->
 <div align="center">
   <a href="https://ahi.id.vn"><img src="./assets/profile-header.gif" alt="aHí đây rồi — Tôi viết mình vào những điều biết chạy." width="100%" /></a>
-  <h2>Developer · Automation Builder · AI Explorer</h2>
-  <p>Turning ideas into code, code into tools, and tools into value.</p>
+  <h2>Turning ideas into code, code into tools, and tools into value.</h2>
 </div>
 
 ---
@@ -13,7 +12,7 @@
 
 Mình viết code, làm ứng dụng và xây dựng những công cụ giúp công việc trở nên đơn giản hơn. Mình thích đi từ một vấn đề thực tế đến một giải pháp hoàn chỉnh: thiết kế giao diện, phát triển logic, tổ chức dữ liệu, tự động hóa quy trình và tận dụng AI đúng chỗ.
 
-[aHi.id.vn](https://ahi.id.vn) là không gian để mình chia sẻ những gì đã học, những thứ tự tay làm ra và những góc nhìn tích lũy trong quá trình làm việc với công nghệ. Với mình, một sản phẩm tốt không nhất thiết phải phức tạp. Nó cần giải quyết đúng vấn đề, dễ sử dụng và đủ tin cậy để tiếp tục phát triển.
+[aHí đây rồi (ahi.id.vn)](https://ahi.id.vn) là không gian để mình chia sẻ những gì đã học, những thứ tự tay làm ra và những góc nhìn tích lũy trong quá trình làm việc với công nghệ. Với mình, một sản phẩm tốt không nhất thiết phải phức tạp. Nó cần giải quyết đúng vấn đề, dễ sử dụng và đủ tin cậy để tiếp tục phát triển.
 
 > Tôi viết mình vào những điều biết chạy.
 
@@ -112,8 +111,6 @@ Thiết kế prompt, tổ chức ngữ cảnh, thử nghiệm và đánh giá đ
 | **[ahiLib](https://github.com/ahiidvn/ahiLib)** · Library | Kho tài nguyên và thành phần tái sử dụng cho các sản phẩm online. |
 | **Web Tools** · Project direction | Hướng phát triển các tiện ích browser-first cho những tác vụ thường ngày. |
 | **Prompt AI Studio** · Concept | Ý tưởng về không gian xây dựng, tổ chức và cải tiến prompt theo cách có hệ thống. |
-
-[Khám phá các repository công khai](https://github.com/ahiidvn?tab=repositories)
 
 ## 05 / How I work
 
