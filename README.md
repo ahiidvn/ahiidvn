@@ -28,7 +28,7 @@ Mình viết code, làm ứng dụng và xây dựng những công cụ giúp c�
 
 Sáu nhóm năng lực phản ánh những công nghệ, nền tảng và công cụ mình sử dụng hoặc nghiên cứu trong quá trình phát triển giải pháp.
 
-### 01 — WEB DEVELOPMENT
+### WEB DEVELOPMENT
 
 Giao diện, trải nghiệm người dùng và những ứng dụng web chạy trực tiếp trên trình duyệt.
 
@@ -39,7 +39,7 @@ Giao diện, trải nghiệm người dùng và những ứng dụng web chạy 
   <img src="./assets/skills-v2/blogger.svg" height="34" alt="Blogger" />
 </p>
 
-### 02 — PROGRAMMING & DATABASE
+### PROGRAMMING & DATABASE
 
 Phát triển ứng dụng, xử lý dữ liệu, truy vấn và tự động hóa những tác vụ kỹ thuật.
 
@@ -54,7 +54,7 @@ Phát triển ứng dụng, xử lý dữ liệu, truy vấn và tự động h�
   <img src="./assets/skills-v2/excel-vba.svg" height="34" alt="Excel VBA" />
 </p>
 
-### 03 — DEVELOPMENT & DEVOPS
+### DEVELOPMENT & DEVOPS
 
 Quản lý mã nguồn, môi trường phát triển và tự động hóa quy trình xây dựng phần mềm.
 
@@ -66,7 +66,7 @@ Quản lý mã nguồn, môi trường phát triển và tự động hóa quy t
   <img src="./assets/skills-v2/visual-studio.svg" height="34" alt="Visual Studio" />
 </p>
 
-### 04 — MICROSOFT POWER PLATFORM
+### MICROSOFT POWER PLATFORM
 
 Phát triển giải pháp low-code, tự động hóa quy trình và trực quan hóa dữ liệu.
 
@@ -77,7 +77,7 @@ Phát triển giải pháp low-code, tự động hóa quy trình và trực qua
   <img src="./assets/skills-v2/power-bi.svg" height="34" alt="Power BI" />
 </p>
 
-### 05 — GENERATIVE AI
+### GENERATIVE AI
 
 Thiết kế prompt, tổ chức ngữ cảnh, thử nghiệm và đánh giá đầu ra của AI tạo sinh.
 
@@ -86,7 +86,7 @@ Thiết kế prompt, tổ chức ngữ cảnh, thử nghiệm và đánh giá đ
   <img src="./assets/skills-v2/prompt-engineering.svg" height="34" alt="Prompt Engineering" />
 </p>
 
-### 06 — AI TOOLS & PLATFORMS
+### AI TOOLS & PLATFORMS
 
 Ứng dụng trợ lý AI trong nghiên cứu, viết nội dung, lập trình và cải thiện năng suất.
 
