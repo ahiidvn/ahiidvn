@@ -15,7 +15,7 @@
 
 ## 01 / About me
 
-**Chào bạn, mình là aHí.**
+**Xin chào, mình là aHí.**
 
 Mình viết code, làm ứng dụng và xây dựng những công cụ giúp công việc trở nên đơn giản hơn. Mình thích đi từ một vấn đề thực tế đến một giải pháp hoàn chỉnh: thiết kế giao diện, phát triển logic, tổ chức dữ liệu, tự động hóa quy trình và tận dụng AI đúng chỗ.
 
