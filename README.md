@@ -4,8 +4,6 @@
   <h2>Turning ideas into code, code into tools, and tools into value.</h2>
 </div>
 
----
-
 ## 01 / About me
 
 **Xin chào, mình là aHí.**
