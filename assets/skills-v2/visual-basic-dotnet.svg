@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="34" viewBox="0 0 188 34" role="img" aria-label="Visual Basic .NET">
+  <title>Visual Basic .NET</title>
+  <rect x=".5" y=".5" width="187" height="33" rx="7" fill="#18181b" stroke="#3f3f46"/>
+  <rect x="5" y="5" width="33" height="24" rx="4" fill="#A78BFA" fill-opacity=".15"/>
+  <rect x="5" y="9" width="2" height="16" rx="1" fill="#A78BFA"/>
+  <text x="22" y="21" text-anchor="middle" font-family="DejaVu Sans Mono,monospace" font-size="10" font-weight="700" fill="#A78BFA">VB</text>
+  <text x="45" y="21.5" font-family="DejaVu Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#f4f4f5">Visual Basic .NET</text>
+</svg>

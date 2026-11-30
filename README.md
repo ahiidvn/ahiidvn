@@ -1,125 +1,154 @@
-<!-- aHi | Personal GitHub profile | Local, self-contained visual assets -->
-
+<!-- aHí / GitHub Profile v2.0 · All artwork is stored in this repository. -->
 <div align="center">
-  <a href="https://ahi.id.vn"><img src="./assets/profile-header.gif" width="100%" alt="aHí đây rồi — Tôi viết mình vào những điều biết chạy. Web, Blogger, AI và Creative Tools." /></a>
-  <br />
-  <strong>Chia sẻ điều tôi biết · Xây dựng điều tôi thích.</strong>
-  <br /><br />
-  <a href="https://ahi.id.vn">Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ahiidvn/ahiLib">ahiLib</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ahiidvn?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ahiidvn?tab=overview">GitHub Activity</a>
+  <a href="https://ahi.id.vn"><img src="./assets/profile-header.gif" alt="aHí đây rồi — Tôi viết mình vào những điều biết chạy." width="100%" /></a>
+  <h2>Developer · Automation Builder · AI Explorer</h2>
+  <p>Turning ideas into code, code into tools, and tools into value.</p>
+  <p>
+    <a href="https://ahi.id.vn"><strong>Website</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/ahiidvn/ahiLib">ahiLib</a> &nbsp;·&nbsp;
+    <a href="https://github.com/ahiidvn?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+    <a href="https://github.com/ahiidvn?tab=overview">GitHub Activity</a>
+  </p>
+  <p><sub>06 TECHNOLOGY DOMAINS &nbsp; / &nbsp; 29 SKILLS &amp; PLATFORMS &nbsp; / &nbsp; ALWAYS CURIOUS</sub></p>
 </div>
 
 ---
 
-## Xin chào, mình là aHí
+## 01 / About me
 
-**Một người thích viết, thích vọc công nghệ và thích tự tay tạo ra những thứ mình cần.**
+**Chào bạn, mình là aHí.**
 
-[ahi.id.vn](https://ahi.id.vn) là góc riêng để mình lưu lại những điều đã học, chia sẻ những cách làm hữu ích và thử nghiệm các ý tưởng trong thế giới số. Từ một đoạn code, một giao diện Blogger đến một công cụ nhỏ hay một bài viết về AI, mình thích quá trình biến sự tò mò thành thứ có thể sử dụng được.
+Mình viết code, làm ứng dụng và xây dựng những công cụ giúp công việc trở nên đơn giản hơn. Mình thích đi từ một vấn đề thực tế đến một giải pháp hoàn chỉnh: thiết kế giao diện, phát triển logic, tổ chức dữ liệu, tự động hóa quy trình và tận dụng AI đúng chỗ.
 
-Không nhất thiết phải làm một điều thật lớn. Một công cụ tiết kiệm vài phút mỗi ngày, một dòng code dễ hiểu hơn hoặc một bài viết giúp ai đó giải quyết vấn đề cũng đáng để làm kỹ.
+[aHi.id.vn](https://ahi.id.vn) là không gian để mình chia sẻ những gì đã học, những thứ tự tay làm ra và những góc nhìn tích lũy trong quá trình làm việc với công nghệ. Với mình, một sản phẩm tốt không nhất thiết phải phức tạp. Nó cần giải quyết đúng vấn đề, dễ sử dụng và đủ tin cậy để tiếp tục phát triển.
 
-```javascript
-const aHi = {
-  website: 'https://ahi.id.vn',
-  interests: ['Web', 'Blogger', 'AI', 'Useful tools'],
-  approach: ['Learn', 'Build', 'Share'],
-  mindset: 'Make things useful. Keep things simple.'
-};
-```
+> Tôi viết mình vào những điều biết chạy.
 
-## Những điều mình đang làm
+## 02 / What I build
 
-| Lĩnh vực | Hướng phát triển |
+| Hướng phát triển | Giá trị hướng đến |
 | :--- | :--- |
-| **Website & Blogger** | Thiết kế giao diện, phát triển template XML, cải thiện trải nghiệm đọc, SEO và hiệu năng. |
-| **Ứng dụng & Lập trình** | Xây dựng công cụ web, xử lý dữ liệu và tự động hóa những thao tác lặp lại. |
-| **AI & Prompt Engineering** | Thử nghiệm prompt có cấu trúc, quy trình làm việc với AI và các công cụ hỗ trợ lập trình. |
-| **Xưởng nhỏ** | Biến những ý tưởng thiết thực thành tiện ích có thể chạy trực tiếp trên trình duyệt. |
-| **Góc nhìn của aHí** | Viết về công nghệ, trải nghiệm làm việc và những thay đổi đáng chú ý trong cuộc sống số. |
+| **Web & Digital Experiences** | Website, giao diện Blogger, ứng dụng client-side và trải nghiệm web gọn gàng, dễ sử dụng. |
+| **Software & Data** | Ứng dụng .NET, lập trình Python, xử lý dữ liệu và các giải pháp dựa trên SQL. |
+| **Automation & Low-code** | Công cụ tự động hóa, Excel VBA và giải pháp trên Microsoft Power Platform nhằm giảm thao tác lặp lại. |
+| **Developer Productivity** | Quy trình Git, GitHub Actions, quản lý mã nguồn, tài liệu và tái sử dụng thành phần. |
+| **AI & Prompt Engineering** | Khai thác AI tạo sinh để nghiên cứu, sáng tạo và hỗ trợ phát triển phần mềm; kiểm chứng kết quả trước khi sử dụng. |
 
-## Công nghệ & kỹ năng
+## 03 / Technical capabilities
 
-<div align="left">
-  <img src="./assets/html-css.svg" height="34" alt="HTML / CSS" />
-  <img src="./assets/javascript.svg" height="34" alt="JavaScript" />
-  <img src="./assets/blogger.svg" height="34" alt="Blogger / XML" />
-  <img src="./assets/python.svg" height="34" alt="Python" />
-  <img src="./assets/sql.svg" height="34" alt="SQL" />
-  <img src="./assets/php.svg" height="34" alt="PHP" />
-  <img src="./assets/git.svg" height="34" alt="Git / GitHub" />
-  <img src="./assets/ai.svg" height="34" alt="AI / Prompt" />
-</div>
+Sáu nhóm năng lực phản ánh những công nghệ, nền tảng và công cụ mình sử dụng hoặc nghiên cứu trong quá trình phát triển giải pháp.
 
-| Năng lực & mối quan tâm | Công nghệ / thực hành |
+### 01 — WEB DEVELOPMENT
+
+Giao diện, trải nghiệm người dùng và những ứng dụng web chạy trực tiếp trên trình duyệt.
+
+<p>
+  <img src="./assets/skills-v2/html.svg" height="34" alt="HTML" />
+  <img src="./assets/skills-v2/css.svg" height="34" alt="CSS" />
+  <img src="./assets/skills-v2/javascript.svg" height="34" alt="JavaScript" />
+  <img src="./assets/skills-v2/blogger.svg" height="34" alt="Blogger" />
+</p>
+
+### 02 — PROGRAMMING & DATABASE
+
+Phát triển ứng dụng, xử lý dữ liệu, truy vấn và tự động hóa những tác vụ kỹ thuật.
+
+<p>
+  <img src="./assets/skills-v2/python.svg" height="34" alt="Python" />
+  <img src="./assets/skills-v2/csharp.svg" height="34" alt="C#" />
+  <img src="./assets/skills-v2/visual-basic-dotnet.svg" height="34" alt="Visual Basic .NET" />
+  <img src="./assets/skills-v2/dotnet.svg" height="34" alt=".NET" />
+  <img src="./assets/skills-v2/sql.svg" height="34" alt="SQL" />
+  <img src="./assets/skills-v2/tsql.svg" height="34" alt="T-SQL" />
+  <img src="./assets/skills-v2/sql-server.svg" height="34" alt="SQL Server" />
+  <img src="./assets/skills-v2/excel-vba.svg" height="34" alt="Excel VBA" />
+</p>
+
+### 03 — DEVELOPMENT & DEVOPS
+
+Quản lý mã nguồn, môi trường phát triển và tự động hóa quy trình xây dựng phần mềm.
+
+<p>
+  <img src="./assets/skills-v2/git.svg" height="34" alt="Git" />
+  <img src="./assets/skills-v2/github.svg" height="34" alt="GitHub" />
+  <img src="./assets/skills-v2/github-actions.svg" height="34" alt="GitHub Actions" />
+  <img src="./assets/skills-v2/visual-studio-code.svg" height="34" alt="Visual Studio Code" />
+  <img src="./assets/skills-v2/visual-studio.svg" height="34" alt="Visual Studio" />
+</p>
+
+### 04 — MICROSOFT POWER PLATFORM
+
+Phát triển giải pháp low-code, tự động hóa quy trình và trực quan hóa dữ liệu.
+
+<p>
+  <img src="./assets/skills-v2/power-apps.svg" height="34" alt="Power Apps" />
+  <img src="./assets/skills-v2/power-automate.svg" height="34" alt="Power Automate" />
+  <img src="./assets/skills-v2/power-automate-desktop.svg" height="34" alt="Power Automate Desktop" />
+  <img src="./assets/skills-v2/power-bi.svg" height="34" alt="Power BI" />
+</p>
+
+### 05 — GENERATIVE AI
+
+Thiết kế prompt, tổ chức ngữ cảnh, thử nghiệm và đánh giá đầu ra của AI tạo sinh.
+
+<p>
+  <img src="./assets/skills-v2/generative-ai.svg" height="34" alt="Generative AI" />
+  <img src="./assets/skills-v2/prompt-engineering.svg" height="34" alt="Prompt Engineering" />
+</p>
+
+### 06 — AI TOOLS & PLATFORMS
+
+Ứng dụng trợ lý AI trong nghiên cứu, viết nội dung, lập trình và cải thiện năng suất.
+
+<p>
+  <img src="./assets/skills-v2/chatgpt.svg" height="34" alt="ChatGPT" />
+  <img src="./assets/skills-v2/openai-codex.svg" height="34" alt="OpenAI Codex" />
+  <img src="./assets/skills-v2/google-gemini.svg" height="34" alt="Google Gemini" />
+  <img src="./assets/skills-v2/anthropic-claude.svg" height="34" alt="Anthropic Claude" />
+  <img src="./assets/skills-v2/microsoft-365-copilot.svg" height="34" alt="Microsoft 365 Copilot" />
+  <img src="./assets/skills-v2/github-copilot.svg" height="34" alt="GitHub Copilot" />
+</p>
+
+## 04 / The project shelf
+
+**Xưởng nhỏ** — nơi những ý tưởng được đưa ra khỏi bản nháp và trở thành thứ có thể dùng được.
+
+| Project | Description |
 | :--- | :--- |
-| **Web development** | HTML, CSS, JavaScript, responsive design, browser APIs |
-| **Blogger customization** | XML templates, widgets, theme customization, technical SEO |
-| **Programming & data** | SQL, Python, PHP, data processing and automation |
-| **Creative development** | UI design, prototyping, client-side utilities |
-| **AI-assisted development** | Prompt engineering, code assistance, validation and iteration |
-| **Developer workflow** | Git, GitHub, documentation and reusable components |
+| **[aHí đây rồi](https://ahi.id.vn)** · Website | Không gian chia sẻ kiến thức, Blogger, công cụ hữu ích và góc nhìn về công nghệ. |
+| **[ahiLib](https://github.com/ahiidvn/ahiLib)** · Library | Kho tài nguyên và thành phần tái sử dụng cho các sản phẩm online. |
+| **Web Tools** · Project direction | Hướng phát triển các tiện ích browser-first cho những tác vụ thường ngày. |
+| **Prompt AI Studio** · Concept | Ý tưởng về không gian xây dựng, tổ chức và cải tiến prompt theo cách có hệ thống. |
 
-## Xưởng nhỏ — Project shelf
+[Khám phá các repository công khai](https://github.com/ahiidvn?tab=repositories)
 
-Những repository và hướng thử nghiệm mình dành thời gian chăm chút.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ahiidvn/ahiLib">ahiLib</a></h3>
-      Thư viện aHí cho các sản phẩm online. Nơi tập hợp những tài nguyên và thành phần dùng lại cho các công cụ, thử nghiệm web.
-      <p><sub>LIBRARY · REUSABLE RESOURCES</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://ahi.id.vn">aHí đây rồi</a></h3>
-      Không gian cá nhân dành cho kiến thức, Blogger, AI, các công cụ và những góc nhìn về công nghệ.
-      <p><sub>WEBSITE · DIGITAL NOTEBOOK</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Web Tools</h3>
-      Hướng phát triển các tiện ích chạy trên trình duyệt: xử lý tài liệu, hình ảnh, dữ liệu và những tác vụ thường ngày.
-      <p><sub>PROJECT DIRECTION · BROWSER-FIRST</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Prompt AI Studio</h3>
-      Ý tưởng về một không gian xây dựng, tổ chức và cải tiến prompt theo cách có hệ thống.
-      <p><sub>PROJECT DIRECTION · AI &amp; PRODUCTIVITY</sub></p>
-    </td>
-  </tr>
-</table>
-
-<a href="https://github.com/ahiidvn?tab=repositories">Khám phá toàn bộ repositories →</a>
-
-## Nhịp làm việc tại Xưởng nhỏ
+## 05 / How I work
 
 <div align="center">
-  <img src="./assets/creative-flow.gif" width="100%" alt="Quy trình sáng tạo: Tò mò, Vọc vạch, Chế tác, Ghi chép, Lan tỏa." />
+  <img src="./assets/creative-flow.gif" width="100%" alt="Tò mò, Vọc vạch, Chế tác, Ghi chép, Lan tỏa." />
 </div>
 
-- Bắt đầu từ một vấn đề thật, thay vì bắt đầu từ một công nghệ đang thịnh hành.
-- Thử nghiệm sớm, giữ lại điều hữu ích và sẵn sàng bỏ những thứ rườm rà.
-- Ưu tiên giao diện dễ hiểu, mã nguồn dễ đọc và trải nghiệm đủ tốt để sử dụng mỗi ngày.
-- Tận dụng AI để mở rộng khả năng sáng tạo, nhưng luôn kiểm tra lại kết quả.
-- Ghi chép và chia sẻ những điều đã học để lần sau không phải bắt đầu lại từ đầu.
+- **Understand first.** Xác định vấn đề và tiêu chí thành công trước khi chọn công nghệ.
+- **Build with intention.** Ưu tiên cấu trúc rõ ràng, mã nguồn dễ bảo trì và trải nghiệm sử dụng thực tế.
+- **Automate what repeats.** Dành thời gian cho những việc cần tư duy, thay vì lặp lại công việc có thể tự động hóa.
+- **AI-assisted, human-verified.** Tận dụng AI để mở rộng năng lực; kiểm tra logic, dữ liệu và đầu ra trước khi đưa vào sử dụng.
+- **Document & improve.** Ghi lại quyết định kỹ thuật, chia sẻ kiến thức và cải tiến từ phản hồi.
 
-## Những điều muốn trao đổi
+## 06 / Let's connect
 
-Mình luôn thích những cuộc trò chuyện về cách thiết kế một website tốt hơn, làm một công cụ hữu ích hơn, viết prompt rõ ràng hơn hoặc đơn giản hóa một vấn đề kỹ thuật. Nếu một repository có phần Issues được mở, bạn có thể gửi góp ý tại đó.
+Nếu bạn cũng quan tâm đến web development, .NET, tự động hóa, Power Platform hay AI, mình luôn sẵn sàng trao đổi về cách làm, ý tưởng và những điều có thể cải thiện. Bạn có thể gửi góp ý qua Issues của các repository phù hợp.
 
-## Dấu chân trên GitHub
-
-Theo dõi các [repository công khai](https://github.com/ahiidvn?tab=repositories) và [hoạt động đóng góp](https://github.com/ahiidvn?tab=overview) của mình trực tiếp trên GitHub. Đây cũng là nơi lưu lại những thử nghiệm, bản nháp và các bước tiến nhỏ theo thời gian.
+<div align="center">
+  <a href="https://github.com/ahiidvn?tab=repositories"><strong>Explore my repositories</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/ahiidvn?tab=overview">View GitHub activity</a> &nbsp;·&nbsp;
+  <a href="https://ahi.id.vn">Visit my website</a>
+</div>
 
 ---
 
 <div align="center">
   <h3>Viết điều có ích. Làm thứ có giá trị.</h3>
-  <p><em>Tôi viết mình vào những điều biết chạy.</em></p>
+  <p><em>Chia sẻ điều tôi biết · Xây dựng điều tôi thích.</em></p>
   <p><a href="https://ahi.id.vn"><strong>ahi.id.vn</strong></a> &nbsp;·&nbsp; <a href="https://github.com/ahiidvn">@ahiidvn</a></p>
   <sub>Made with curiosity, care &amp; a little bit of code.</sub>
 </div>
