@@ -3,12 +3,6 @@
   <a href="https://ahi.id.vn"><img src="./assets/profile-header.gif" alt="aHí đây rồi — Tôi viết mình vào những điều biết chạy." width="100%" /></a>
   <h2>Developer · Automation Builder · AI Explorer</h2>
   <p>Turning ideas into code, code into tools, and tools into value.</p>
-  <p>
-    <a href="https://ahi.id.vn"><strong>Website</strong></a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahiidvn/ahiLib">ahiLib</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahiidvn?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-    <a href="https://github.com/ahiidvn?tab=overview">GitHub Activity</a>
-  </p>
 </div>
 
 ---
