@@ -101,14 +101,21 @@ Thiết kế prompt, tổ chức ngữ cảnh, thử nghiệm và đánh giá đ
 
 ## 04 / The project shelf
 
-**Xưởng nhỏ** — nơi những ý tưởng được đưa ra khỏi bản nháp và trở thành thứ có thể dùng được.
+**Xưởng nhỏ của aHí** là nơi tôi biến những ý tưởng trong bản nháp thành công cụ có thể dùng ngay trên trình duyệt. Mỗi dự án bắt đầu từ một việc cụ thể: làm ảnh bìa, xử lý tài liệu, thử một prompt hay đơn giản là tìm đúng emoji để dùng.
 
-| Project | Description |
+| Dự án | Dùng để làm gì? |
 | :--- | :--- |
-| **[aHí đây rồi](https://ahi.id.vn)** · Website | Không gian chia sẻ kiến thức, Blogger, công cụ hữu ích và góc nhìn về công nghệ. |
-| **[ahiLib](https://github.com/ahiidvn/ahiLib)** · Library | Kho tài nguyên và thành phần tái sử dụng cho các sản phẩm online. |
-| **Web Tools** · Project direction | Hướng phát triển các tiện ích browser-first cho những tác vụ thường ngày. |
-| **Prompt AI Studio** · Concept | Ý tưởng về không gian xây dựng, tổ chức và cải tiến prompt theo cách có hệ thống. |
+| **Thumbnail Studio** | Thiết kế thumbnail và ảnh bìa cho video, bài viết và nội dung số. |
+| **Image Studio** | Cắt, ghép, nén, đổi định dạng ảnh và che thông tin nhạy cảm trước khi chia sẻ. |
+| **Video Studio** | Dựng video từ ảnh, clip, nhạc và chữ. |
+| **PDF Studio** | Gộp, tách, sắp xếp trang và xử lý tài liệu PDF. |
+| **QR & Label Studio** | Tạo mã QR và thiết kế tem nhãn để in hoặc chia sẻ. |
+| **Kho Emoji Online** | Tìm và sao chép emoji để dùng trong bài viết, tin nhắn hoặc giao diện web. |
+| **Prompt Lab** | Viết, chạy thử và cải tiến prompt dựa trên kết quả kiểm thử. |
+| **Fun Quizmaster** | Chơi đoán chữ tiếng Việt hoặc trình chiếu câu đố khi livestream. |
+| **CV Studio** | Soạn CV, đổi mẫu mà không phải nhập lại nội dung và xuất hồ sơ ngay trên trình duyệt. |
+
+**[Khám phá Xưởng nhỏ](https://www.ahi.id.vn/#ung-dung)**
 
 ## 05 / How I work
 
